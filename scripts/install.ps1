@@ -56,8 +56,8 @@ try {
     & $Dest --version
     Write-Host ""
     Write-Host "Next steps:"
-    Write-Host "  1. aghub device init --id win-laptop --remote ssh://<vault-host>/~/sessionforge-vault --tendency `"Windows laptop: writing, PPT, remote ops`""
-    Write-Host "  2. aghub device pubkey   (copy JSON and run `aghub device enroll --pubkey-json '...'` on your primary device)"
+    Write-Host "  1. aghub device init --id win-laptop --remote ssh://<vault-host>/~/sessionforge-vault --tendency `"Windows laptop: writing, slides, remote ops`""
+    Write-Host "  2. aghub device pubkey   (copy JSON and run 'aghub device enroll --pubkey-json ...' on your primary device)"
     Write-Host "  3. aghub pull --all && aghub status"
 } finally {
     Remove-Item -Path $TmpDir -Recurse -Force -ErrorAction SilentlyContinue
